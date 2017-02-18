@@ -10,7 +10,10 @@ For Demo
 2.about(dash board)
 Resume
 
-3.Trace
+3.Contact
+mail/github/
+
+4.Trace
 project detail
 
 
