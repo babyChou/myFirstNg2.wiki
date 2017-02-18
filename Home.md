@@ -13,8 +13,10 @@ Resume
 3.Contact
 mail/github/
 
-4.Trace
+4.Trace (main project)
 project detail
+
+5.Feature trying
 
 
 
